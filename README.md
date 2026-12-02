@@ -25,6 +25,10 @@ Antes de formarme en datos, trabajé 16 años como **Terapeuta Ocupacional**. De
 **Bases de datos:** PostgreSQL, SQLite, Supabase  
 **Otras:** Git, GitHub, Jupyter, VS Code, Streamlit, Docker
 
+## In English
+
+Data Scientist trained in The Bridge's **Data Science & AI** bootcamp (2026), after 16 years as an **occupational therapist**. That experience shapes how I work: understand the problem well before looking for the solution, and explain results so that everyone can follow them. My projects cover Machine Learning (Uptime Guard), exploratory data analysis (Radiografía Laboral), relational databases with PostgreSQL (Escuela de bootcamps) and Python (Hundir la flota). Each README includes a short summary in English.
+
 ## Contacto
 
 [LinkedIn](https://www.linkedin.com/in/sheila-albarr%C3%A1n-garc%C3%ADa-77a861345/)
