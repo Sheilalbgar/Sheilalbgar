@@ -11,7 +11,7 @@ Antes de formarme en datos, trabajé 16 años como **Terapeuta Ocupacional**. De
 | [**Uptime Guard**](https://github.com/Sheilalbgar/uptime-guard) | Machine Learning: predice qué discos duros de un centro de datos van a fallar en los próximos 30 días (datos reales de Backblaze, ~340.000 discos). Random Forest con validación agrupada por disco, semáforo de riesgo y app en Streamlit | scikit-learn · Random Forest · LightGBM · Streamlit |
 | [**Radiografía Laboral**](https://github.com/Sheilalbgar/radiografia-laboral-eda) | Análisis exploratorio del absentismo por salud en España con 4 fuentes oficiales: limpieza, integración, contraste de hipótesis y estimación del ahorro | pandas · SQL · SciPy · Matplotlib · Seaborn |
 | [**Escuela de bootcamps**](https://github.com/Sheilalbgar/escuela-bootcamps-postgresql) | Base de datos relacional normalizada en 3FN, carga automática desde CSV y 14 consultas de negocio (proyecto en grupo) | PostgreSQL · Supabase · SQLAlchemy · Docker |
-| [**Hundir la flota**](https://github.com/Sheilalbgar/hundir-la-flota-python) | El juego clásico contra la máquina, en la terminal | Python · NumPy |
+| [**Hundir la flota**](https://github.com/Sheilalbgar/hundir-la-flota-python) | El juego clásico contra la máquina en la terminal, con código organizado en funciones, docstrings y tests con pytest | Python · NumPy · pytest |
 
 <!-- Cuando radar-laboral-ml sea público, pegar esta fila en la tabla, debajo de Uptime Guard:
 | [**Radar Laboral**](https://github.com/Sheilalbgar/radar-laboral-ml) | Machine Learning: detecta qué trabajadores tienen más riesgo de faltar por salud. Clasificación con 8 algoritmos comparados, segmentación con K-Means y app en Streamlit | scikit-learn · LightGBM · CatBoost · XGBoost · Streamlit |
